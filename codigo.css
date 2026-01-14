@@ -1,0 +1,1233 @@
+a{
+    text-decoration:none;
+    color: white;
+    text-transform: none;
+    transition: 0.25s ease;
+}
+
+ul{
+    display: flex;
+    flex-wrap:wrap;
+    list-style:none;
+    
+}
+
+ul li {
+    text-decoration:none;
+    margin:0 0.75em 0 0.75em;
+}
+ul :hover a {
+    color: #300345;
+}
+ul:hover a :hover{
+    color: #8e8e8e;
+    box-shadow: 0 2px 0 0 currentColor;
+    
+}
+
+@keyframes hero-gradient-animation {
+    0% {
+        --c-0: hsla(278.9999838436351, 100%, 27%, 1);
+        --y-0: 93%;
+        --x-0: 93%;
+        --s-start-0: 14.489998991212337%;
+        --s-end-0: 72%;
+        --y-1: 9%;
+        --s-start-1: 0%;
+        --s-end-1: 45%;
+        --c-1: hsla(166.53061224489795, 72%, 60%, 1);
+        --x-1: 26%;
+        --x-5: 92%;
+        --y-5: 37%;
+        --c-5: hsla(248.30769230769235, 52%, 24%, 1);
+        --s-start-5: 2.9253667596993065%;
+        --s-end-5: 22.388851682060018%;
+        --c-6: hsla(212.47058823529412, 100%, 50%, 0.19);
+        --x-6: 101%;
+        --y-6: 16%;
+        --s-start-6: 13.173642363290591%;
+        --s-end-6: 31.747336520355095%;
+        --x-7: 90%;
+        --y-7: 13%;
+        --s-start-7: 1%;
+        --s-end-7: 31%;
+        --c-7: hsla(227.6470588235294, 98%, 53%, 1);
+        --s-start-8: 3.985353824694249%;
+        --s-end-8: 13.103042116379756%;
+        --y-8: 56%;
+        --x-8: 104%;
+        --c-8: hsla(166.53061224489795, 71%, 60%, 0.32);
+        --y-9: 19%;
+        --x-9: 97%;
+        --c-9: hsla(219.2079207920792, 83%, 23%, 0.18);
+        --s-start-9: 18.597054544690312%;
+        --s-end-9: 31%;
+    }
+
+    100% {
+        --c-0: hsla(260.6326427334057, 100%, 30%, 1);
+        --y-0: 9%;
+        --x-0: 7%;
+        --s-start-0: 2.391200382592061%;
+        --s-end-0: 43.902064173373226%;
+        --y-1: 93%;
+        --s-start-1: 9%;
+        --s-end-1: 54.805582404585024%;
+        --c-1: hsla(89.69696969696969, 69%, 71%, 1);
+        --x-1: 96%;
+        --x-5: 54%;
+        --y-5: 99%;
+        --c-5: hsla(271.9148936170212, 98%, 53%, 0.31);
+        --s-start-5: 3%;
+        --s-end-5: 32.537089799783296%;
+        --c-6: hsla(262.82352941176475, 100%, 50%, 0.15);
+        --x-6: 104%;
+        --y-6: 43%;
+        --s-start-6: 6%;
+        --s-end-6: 42.501105312974815%;
+        --x-7: 104%;
+        --y-7: -16%;
+        --s-start-7: 5%;
+        --s-end-7: 13.10107024898374%;
+        --c-7: hsla(298.60465116279073, 36%, 23%, 1);
+        --s-start-8: 2.391200382592061%;
+        --s-end-8: 27.141813016850573%;
+        --y-8: 30%;
+        --x-8: 97%;
+        --c-8: hsla(180, 100%, 50%, 0.11);
+        --y-9: 4%;
+        --x-9: 78%;
+        --c-9: hsla(219.2079207920792, 83%, 23%, 0.59);
+        --s-start-9: 5%;
+        --s-end-9: 21.32164536610654%;
+    }
+}
+@keyframes hero-gradient-animation {
+    0% {
+        --c-0: hsla(214.14704266716453, 91%, 23%, 1);
+        --x-0: 93%;
+        --y-0: 93%;
+        --s-start-0: 14.489998991212337%;
+        --s-end-0: 72%;
+        --s-start-1: 0%;
+        --s-end-1: 45%;
+        --y-1: 9%;
+        --c-1: hsla(166.53061224489795, 72%, 60%, 1);
+        --x-1: 26%;
+        --x-2: 15%;
+        --y-2: 79%;
+        --c-2: hsla(257.14285714285717, 91%, 27%, 0.35);
+        --s-start-2: 2.9253667596993065%;
+        --s-end-2: 22.388851682060018%;
+        --y-3: 104%;
+        --s-start-3: 3.985353824694249%;
+        --s-end-3: 47.580278608924694%;
+        --x-3: 40%;
+        --c-3: hsla(212.47058823529412, 100%, 50%, 0.5);
+        --x-4: 0%;
+        --s-start-4: 2.391200382592061%;
+        --s-end-4: 29.307684556768592%;
+        --c-4: hsla(224.44444444444443, 72%, 36%, 1);
+        --y-4: 60%;
+        --y-5: 37%;
+        --x-5: 92%;
+        --c-5: hsla(248.30769230769238, 51%, 43%, 1);
+        --s-start-5: 2.9253667596993065%;
+        --s-end-5: 22.388851682060018%;
+        --c-6: hsla(212.47058823529412, 100%, 50%, 0.19);
+        --x-6: 101%;
+        --s-start-6: 13.173642363290591%;
+        --s-end-6: 31.747336520355095%;
+        --y-6: 16%;
+        --x-7: 90%;
+        --s-start-7: 1%;
+        --s-end-7: 31%;
+        --c-7: hsla(227.6470588235294, 98%, 53%, 1);
+        --y-7: 13%;
+        --x-8: 104%;
+        --s-start-8: 3.985353824694249%;
+        --s-end-8: 13.103042116379756%;
+        --c-8: hsla(166.53061224489795, 71%, 60%, 0.32);
+        --y-8: 56%;
+        --x-9: 97%;
+        --s-start-9: 18.597054544690312%;
+        --s-end-9: 31%;
+        --c-9: hsla(219.2079207920792, 83%, 23%, 0.18);
+        --y-9: 19%;
+    }
+
+    100% {
+        --c-0: hsla(215.3846153846154, 55%, 18%, 1);
+        --x-0: 7%;
+        --y-0: 9%;
+        --s-start-0: 2.391200382592061%;
+        --s-end-0: 43.902064173373226%;
+        --s-start-1: 9%;
+        --s-end-1: 54.805582404585024%;
+        --y-1: 93%;
+        --c-1: hsla(166.53061224489795, 72%, 60%, 1);
+        --x-1: 96%;
+        --x-2: -2%;
+        --y-2: 103%;
+        --c-2: hsla(166.53061224489795, 72%, 60%, 1);
+        --s-start-2: 3%;
+        --s-end-2: 26.722813338714598%;
+        --y-3: 82%;
+        --s-start-3: 2.391200382592061%;
+        --s-end-3: 32.0689540200964%;
+        --x-3: 33%;
+        --c-3: hsla(180, 100%, 50%, 0.26);
+        --x-4: 37%;
+        --s-start-4: 4.40642490323111%;
+        --s-end-4: 37.23528104246256%;
+        --c-4: hsla(212.43243243243245, 88%, 26%, 0.58);
+        --y-4: 81%;
+        --y-5: 99%;
+        --x-5: 54%;
+        --c-5: hsla(271.9148936170212, 98%, 53%, 0.31);
+        --s-start-5: 3%;
+        --s-end-5: 32.537089799783296%;
+        --c-6: hsla(262.82352941176475, 100%, 50%, 0.15);
+        --x-6: 104%;
+        --s-start-6: 6%;
+        --s-end-6: 42.501105312974815%;
+        --y-6: 43%;
+        --x-7: 104%;
+        --s-start-7: 5%;
+        --s-end-7: 13.10107024898374%;
+        --c-7: hsla(298.60465116279073, 36%, 23%, 1);
+        --y-7: -16%;
+        --x-8: 97%;
+        --s-start-8: 2.391200382592061%;
+        --s-end-8: 27.141813016850573%;
+        --c-8: hsla(180, 100%, 50%, 0.11);
+        --y-8: 30%;
+        --x-9: 78%;
+        --s-start-9: 5%;
+        --s-end-9: 21.32164536610654%;
+        --c-9: hsla(219.2079207920792, 83%, 23%, 0.59);
+        --y-9: 4%;
+    }
+}
+
+@property --c-0 {
+    syntax: '<color>';
+    inherits: false;
+    initial-value: hsla(214.14704266716453, 91%, 23%, 1)
+}
+
+@property --x-0 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 93%
+}
+
+@property --y-0 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 93%
+}
+
+@property --s-start-0 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 14.489998991212337%
+}
+
+@property --s-end-0 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 72%
+}
+
+@property --s-start-1 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 0%
+}
+
+@property --s-end-1 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 45%
+}
+
+@property --y-1 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 9%
+}
+
+@property --c-1 {
+    syntax: '<color>';
+    inherits: false;
+    initial-value: hsla(166.53061224489795, 72%, 60%, 1)
+}
+
+@property --x-1 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 26%
+}
+
+@property --x-2 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 15%
+}
+
+@property --y-2 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 79%
+}
+
+@property --c-2 {
+    syntax: '<color>';
+    inherits: false;
+    initial-value: hsla(257.14285714285717, 91%, 27%, 0.35)
+}
+
+@property --s-start-2 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 2.9253667596993065%
+}
+
+@property --s-end-2 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 22.388851682060018%
+}
+
+@property --y-3 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 104%
+}
+
+@property --s-start-3 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 3.985353824694249%
+}
+
+@property --s-end-3 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 47.580278608924694%
+}
+
+@property --x-3 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 40%
+}
+
+@property --c-3 {
+    syntax: '<color>';
+    inherits: false;
+    initial-value: hsla(212.47058823529412, 100%, 50%, 0.5)
+}
+
+@property --x-4 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 0%
+}
+
+@property --s-start-4 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 2.391200382592061%
+}
+
+@property --s-end-4 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 29.307684556768592%
+}
+
+@property --c-4 {
+    syntax: '<color>';
+    inherits: false;
+    initial-value: hsla(224.44444444444443, 72%, 36%, 1)
+}
+
+@property --y-4 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 60%
+}
+
+@property --y-5 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 37%
+}
+
+@property --x-5 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 92%
+}
+
+@property --c-5 {
+    syntax: '<color>';
+    inherits: false;
+    initial-value: hsla(248.30769230769238, 51%, 43%, 1)
+}
+
+@property --s-start-5 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 2.9253667596993065%
+}
+
+@property --s-end-5 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 22.388851682060018%
+}
+
+@property --c-6 {
+    syntax: '<color>';
+    inherits: false;
+    initial-value: hsla(212.47058823529412, 100%, 50%, 0.19)
+}
+
+@property --x-6 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 101%
+}
+
+@property --s-start-6 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 13.173642363290591%
+}
+
+@property --s-end-6 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 31.747336520355095%
+}
+
+@property --y-6 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 16%
+}
+
+@property --x-7 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 90%
+}
+
+@property --s-start-7 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 1%
+}
+
+@property --s-end-7 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 31%
+}
+
+@property --c-7 {
+    syntax: '<color>';
+    inherits: false;
+    initial-value: hsla(227.6470588235294, 98%, 53%, 1)
+}
+
+@property --y-7 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 13%
+}
+
+@property --x-8 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 104%
+}
+
+@property --s-start-8 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 3.985353824694249%
+}
+
+@property --s-end-8 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 13.103042116379756%
+}
+
+@property --c-8 {
+    syntax: '<color>';
+    inherits: false;
+    initial-value: hsla(166.53061224489795, 71%, 60%, 0.32)
+}
+
+@property --y-8 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 56%
+}
+
+@property --x-9 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 97%
+}
+
+@property --s-start-9 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 18.597054544690312%
+}
+
+@property --s-end-9 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 31%
+}
+
+@property --c-9 {
+    syntax: '<color>';
+    inherits: false;
+    initial-value: hsla(219.2079207920792, 83%, 23%, 0.18)
+}
+
+@property --y-9 {
+    syntax: '<percentage>';
+    inherits: false;
+    initial-value: 19%
+}
+.fondo-inicio{
+    --c-0: hsla(214.14704266716453, 91%, 23%, 1);
+    --x-0: 93%;
+    --y-0: 93%;
+    --y-1: 9%;
+    --c-1: hsla(166.53061224489795, 72%, 60%, 1);
+    --x-1: 26%;
+    --x-2: 15%;
+    --y-2: 79%;
+    --c-2: hsla(257.14285714285717, 91%, 27%, 0.35);
+    --y-3: 104%;
+    --x-3: 40%;
+    --c-3: hsla(212.47058823529412, 100%, 50%, 0.5);
+    --x-4: 0%;
+    --c-4: hsla(224.44444444444443, 72%, 36%, 1);
+    --y-4: 60%;
+    --y-5: 37%;
+    --x-5: 92%;
+    --c-5: hsla(248.30769230769238, 51%, 43%, 1);
+    --c-6: hsla(212.47058823529412, 100%, 50%, 0.19);
+    --x-6: 101%;
+    --y-6: 16%;
+    --x-7: 90%;
+    --c-7: hsla(227.6470588235294, 98%, 53%, 1);
+    --y-7: 13%;
+    --x-8: 104%;
+    --c-8: hsla(166.53061224489795, 71%, 60%, 0.32);
+    --y-8: 56%;
+    --x-9: 97%;
+    --c-9: hsla(219.2079207920792, 83%, 23%, 0.18);
+    --y-9: 19%;
+    ;
+    background-color: hsla(215.47057207892925, 46%, 50%, 1);
+    background-image: radial-gradient(circle at var(--x-0) var(--y-0), var(--c-0) var(--s-start-0), transparent var(--s-end-0)), radial-gradient(circle at var(--x-1) var(--y-1), var(--c-1) var(--s-start-1), transparent var(--s-end-1)), radial-gradient(circle at var(--x-2) var(--y-2), var(--c-2) var(--s-start-2), transparent var(--s-end-2)), radial-gradient(circle at var(--x-3) var(--y-3), var(--c-3) var(--s-start-3), transparent var(--s-end-3)), radial-gradient(circle at var(--x-4) var(--y-4), var(--c-4) var(--s-start-4), transparent var(--s-end-4)), radial-gradient(circle at var(--x-5) var(--y-5), var(--c-5) var(--s-start-5), transparent var(--s-end-5)), radial-gradient(circle at var(--x-6) var(--y-6), var(--c-6) var(--s-start-6), transparent var(--s-end-6)), radial-gradient(circle at var(--x-7) var(--y-7), var(--c-7) var(--s-start-7), transparent var(--s-end-7)), radial-gradient(circle at var(--x-8) var(--y-8), var(--c-8) var(--s-start-8), transparent var(--s-end-8)), radial-gradient(circle at var(--x-9) var(--y-9), var(--c-9) var(--s-start-9), transparent var(--s-end-9));
+    animation: hero-gradient-animation 10s linear infinite alternate;
+    background-blend-mode: normal, normal, normal, normal, normal, normal, normal, normal, normal, normal;
+}
+#saludo{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 40px;
+    color: beige;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgb(42, 55, 98);
+    margin-top: 90px;
+    margin-bottom: 5px;
+}
+.parrafo-principal{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    font-size: 140px;
+    color: beige;
+    font-weight: bold;
+    text-shadow: 2px 2px 4px rgb(42, 55, 98);
+    margin-top: 50PX;
+    
+}
+
+.slice {
+  --c1: #f9f9f9;
+  --c2: #7865e3;
+  --size-letter: 32px;
+  padding: 0.5em 1em;
+  font-size: var(--size-letter);
+
+  background-color: transparent;
+  border: calc(var(--size-letter) / 6) solid var(--c2);
+  border-radius: 0.2em;
+  cursor: pointer;
+
+  overflow: hidden;
+  position: relative;
+  transition: 300ms cubic-bezier(0.83, 0, 0.17, 1);
+
+  & > .text {
+    font-weight: 700;
+    color: var(--c2);
+    position: relative;
+    z-index: 1;
+    transition: color 700ms cubic-bezier(0.83, 0, 0.17, 1);
+  }
+}
+
+.slice {
+  --c1: #3d1a70;
+  --c2: #fffeff;
+  --size-letter: 32px;
+  padding: 0.5em 1em;
+  font-size: var(--size-letter);
+  font-family: Georgia, 'Times New Roman', Times, serif;
+
+  background-color: transparent;
+  border: calc(var(--size-letter) / 6) solid var(--c2);
+  border-radius: 0.2em;
+  cursor: pointer;
+
+  overflow: hidden;
+  position: relative;
+  transition: 300ms cubic-bezier(0.83, 0, 0.17, 1);
+
+  & > .text {
+    font-weight: 700;
+    color: var(--c2);
+    position: relative;
+    z-index: 1;
+    transition: color 700ms cubic-bezier(0.83, 0, 0.17, 1);
+  }
+}
+
+.slice::after {
+  content: "";
+
+  width: 0;
+  height: calc(300% + 1em);
+
+  position: absolute;
+  translate: -50% -50%;
+  inset: 50%;
+  rotate: 30deg;
+
+  background-color: var(--c2);
+  transition: 1000ms cubic-bezier(0.83, 0, 0.17, 1);
+}
+
+.slice:hover {
+  & > .text {
+    color: var(--c1);
+  }
+  &::after {
+    width: calc(120% + 1em);
+  }
+}
+
+.slice:active {
+  scale: 0.98;
+  filter: brightness(0.9);
+}
+
+
+.fondo-juegos{
+    background-color: #300345;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+}
+
+.titulo-juego{
+    text-align: center;
+    width: 100%;
+    font-size: 70px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    text-shadow: 2px 2px 4px rgb(42, 55, 98);
+    color: #f7e9d1;
+}
+
+.contenedor {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+
+.interacty_padding {
+  margin-bottom: -300px;
+}
+
+
+.interacty_wrapper {
+  display: flex !important;
+  flex-direction: column;
+  align-items: center;
+}
+
+
+#juego2 {
+  margin: 15px 0;
+  text-align: center;
+  font-size: 38px;
+  color: white;
+}
+
+
+.educaplay {
+  display: block;
+  margin: -250px auto 40px auto;
+  width: 795px;
+  height: 690px;
+}
+
+.banner {
+  width: 100%;
+  height: 300px;                 
+  background-image: url("Definitivo.png");
+  background-size: cover;        
+  background-position: center;   
+  background-repeat: no-repeat;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.banner h1 {
+  color: white;
+  font-size: 40px;
+  background: rgba(0,0,0,0.4);
+  padding: 10px 20px;
+  border-radius: 10px;
+}
+
+.div-informacion{
+    position: relative;
+    width: 740px;
+    margin: 70px auto;
+    padding: 50px 60px;
+
+    background-color: #ffffff;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    
+
+}
+.div-informacion:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+        }
+
+
+.div-informacion::before{
+    content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 8px;
+    width: 100%;
+    background: linear-gradient(90deg, #00b4d8, #90dbf4);
+    border-radius: 18px 18px 0 0;
+}
+
+#futuro{
+    text-align: center;
+    font-size: 42px;
+    font-weight: bold;
+    margin-bottom: 8px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+#sub{
+    text-align: center;
+    font-size: 28px;
+    color: #0077b6;
+    margin-bottom: 12px;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+#info{
+    font-size: 19px;
+    line-height: 1.8;
+    color: #300345;
+    max-width: 850px;
+    margin: 0 auto;
+    text-align: justify;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+
+.container{
+    gap: 16px;
+    width: 80%;
+    height: 260px;
+    list-style: none;
+    position: relative;
+    max-width: 1000px;
+    display: flex;
+    justify-content: center;
+    
+}
+  
+
+
+.container li{
+    position: relative;
+    flex: 0 0 80px;
+    border-radius: 12px;
+    overflow: hidden;
+    cursor: pointer;
+    transition: all 0.4s ease;
+    box-shadow: 5px 10px 15px rgba(0,0,0,0.4);
+}
+
+.container li img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+
+.container li:hover{
+    flex: 0 0 260px;
+    transform: scale(1.05);
+    z-index: 10;
+}
+
+
+.contenido{
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        0deg,
+        rgba(0,0,0,0.75) 20%,
+        rgba(0,0,0,0) 100%
+    );
+    display: flex;
+    align-items: flex-end;
+    padding: 15px;
+    opacity: 0;
+    transition: 0.4s;
+}
+
+
+.contenido h2{
+    color: #f7e9d1;
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.contenido p{
+    color: #f7e9d1;
+    font-size: 12px;
+}
+
+
+.container li:hover .contenido{
+    opacity: 1;
+}
+.fondo-informacion,.titulo-seccion, h4,.intro-decision,.consejos-grid,.consejo-item {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        }
+
+  
+        
+        .fondo-informacion {
+            background-color:#00A8E7;
+            color: #333333;
+            line-height: 1.6;
+            padding: 20px;
+            max-width: 1200px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        
+        .seccion-decision {
+            background-color: #ffffff;
+            border-radius: 18px;
+            padding: 30px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            position: relative;
+            width: 740px;
+            margin: 70px auto;
+            padding: 50px 60px;
+            
+        }
+        .seccion-decision::before{
+            content: "";
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: 8px;
+            width: 100%;
+            background: linear-gradient(90deg, #00b4d8, #90dbf4);
+            border-radius: 18px 18px 0 0;
+        }
+        
+    
+        .titulo-seccion {
+            color: #0077b6;
+            text-align: center;
+            margin-bottom: 25px;
+            padding-bottom: 15px;
+            font-size: 1.8rem;
+            font-size: 28px;
+        }
+        .intro-decision {
+            margin-bottom: 25px;
+            font-size: 1.1rem;
+            color: #444444;
+        }
+        
+        
+        
+        .consejos-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 25px;
+            margin-top: 20px;
+        }
+        
+        .consejo-item {
+            background-color: #FBF4E8;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #4a7bc2;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            height: 100%;
+        }
+        
+        .consejo-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+        }
+        
+        .consejo-item h4 {
+            color: #2c5aa0;
+            margin-bottom: 12px;
+            font-size: 1.2rem;
+            display: flex;
+            align-items: center;
+        }
+        
+        .consejo-item h4::before {
+            content: "✓";
+            background-color: #4a7bc2;
+            color: white;
+            width: 24px;
+            height: 24px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 10px;
+            font-size: 0.9rem;
+        }
+        .banner {
+  width: 100%;
+  height: 316px;
+  object-fit: cover;
+  box-shadow: 15px 6px 15px rgba(0, 0, 0, 0.1);
+
+
+}
+
+#fondo-ciencias{
+    background-color: #60A548;
+}
+       
+#ciencias-1{
+     position: relative;
+    width: 740px;
+    margin: 70px auto;
+    padding: 50px 60px;
+
+    background-color: #ffffff;
+
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    
+
+}
+
+#general-ciencias{
+    font-size: 19px;
+    line-height: 1.8;
+    color: #300345;
+    max-width: 850px;
+    margin: 0 auto;
+    text-align: justify;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+.beneficios-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 40px;
+    align-items: flex-start;
+    width: 100%;
+    flex-wrap: nowrap;
+}
+
+
+.beneficio-card {
+    background-color: #ffffff;
+ 
+    padding: 25px;
+    max-width: 520px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+    width: 330px;
+    height: 300px;
+}
+
+.beneficio-card:hover {
+    transform: translateY(-5px);
+}
+
+.beneficio-card h4 {
+    color: #004313;
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.beneficio-card h4::before {
+    content: "✓";
+    background-color: #0DA64E;
+    color: #fff;
+    width: 36px;
+    height: 26px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 10px;
+    font-size: 0.9rem;
+}
+
+.beneficio-card p {
+    margin-bottom: 12px;
+    color: #333;
+}
+
+.beneficio-card ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.beneficio-card ul li {
+    padding-left: 22px;
+    margin-bottom: 10px;
+    position: relative;
+    color: #444;
+}
+
+.beneficio-card ul li::before {
+    content: "✔";
+    position: absolute;
+    left: 0;
+    color: #0DA64E;
+    font-weight: bold;
+}
+
+
+#fondo-informatica{
+    background-color: #1B2F85;
+}
+.beneficios-container1 {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 40px;
+    align-items: flex-start;
+    width: 100%;
+    flex-wrap: nowrap;
+}
+
+
+.beneficio-card1 {
+    background-color: #ffffff;
+ 
+    padding: 25px;
+    max-width: 520px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+    width: 330px;
+    height: 300px;
+}
+
+.beneficio-card1:hover {
+    transform: translateY(-5px);
+}
+
+.beneficio-card1 h4 {
+    color: #004313;
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.beneficio-card1 h4::before {
+    content: "✓";
+    background-color: #1919a7;
+    color: #fff;
+    width: 36px;
+    height: 26px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 10px;
+    font-size: 0.9rem;
+}
+
+.beneficio-card1 p {
+    margin-bottom: 12px;
+    color: #333;
+}
+
+.beneficio-card1 ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.beneficio-card1 ul li {
+    padding-left: 22px;
+    margin-bottom: 10px;
+    position: relative;
+    color: #444;
+}
+
+.beneficio-card1 ul li::before {
+    content: "✔";
+    position: absolute;
+    left: 0;
+    color: #231aa4;
+    font-weight: bold;
+}
+
+
+#fondo-contable{
+    background-color: #E99846;
+}
+.beneficios-container2 {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 40px;
+    align-items: flex-start;
+    width: 100%;
+    flex-wrap: nowrap;
+}
+
+
+.beneficio-card2 {
+    background-color: #ffffff;
+ /* azul claro */
+    padding: 25px;
+    max-width: 520px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    transition: transform 0.3s ease;
+    width: 330px;
+    height: 300px;
+}
+
+.beneficio-card2:hover {
+    transform: translateY(-5px);
+}
+
+.beneficio-card2 h4 {
+    color: #004313;
+    font-size: 1.3rem;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+
+.beneficio-card2 h4::before {
+    content: "✓";
+    background-color: #d8800d;
+    color: #fff;
+    width: 36px;
+    height: 26px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 10px;
+    font-size: 0.9rem;
+}
+
+.beneficio-card2 p {
+    margin-bottom: 12px;
+    color: #333;
+}
+
+.beneficio-card2 ul {
+    list-style: none;
+    padding-left: 0;
+}
+
+.beneficio-card2 ul li {
+    padding-left: 22px;
+    margin-bottom: 10px;
+    position: relative;
+    color: #444444;
+}
+
+.beneficio-card2 ul li::before {
+    content: "✔";
+    position: absolute;
+    left: 0;
+    color: #e16c05;
+    font-weight: bold;
+}
+.video-ciencias{
+    position: relative;
+    width: 70%;          /* más ancho → horizontal */
+    max-width: 720px;    /* límite */
+    margin: 20px auto;
+   
+}
+
+.video-ciencias iframe{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: none;
+    border-radius: 8px;
+}
